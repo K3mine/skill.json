@@ -13,6 +13,7 @@ Toutes les skills s'installent **globalement** dans `~/.claude/skills`, donc dis
 | `ai-voice-cloning` | Clonage de voix | `npx -y skills add inferen-sh/skills --skill ai-voice-cloning --agent claude-code -g` |
 | `voice-clone-from-video` | Clone ta voix depuis un clip vidéo | `npx -y skills add itsryanarmani/skills --skill voice-clone-from-video --agent claude-code -g` |
 | `ffmpeg-skill` | Montage local, mux audio/vidéo | `npx -y ffmpeg-skill --claude` |
+| `caveman` | Réponses en style télégraphique, pour consommer moins de tokens | `npx -y skills add JuliusBrussee/caveman --skill caveman --agent claude-code -g` |
 
 `ffmpeg-skill` a son propre installeur, qui refuse l'option `-g`. Son option `--claude` (comportement par défaut) installe déjà dans `~/.claude/skills/ffmpeg-skill`.
 
