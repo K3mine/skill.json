@@ -55,6 +55,13 @@
       "description": "Montage local, mux audio/vidéo",
       "category": "editing",
       "note": "Installeur propre (pas le CLI skills) : refuse -g ; --claude installe déjà dans ~/.claude/skills/ffmpeg-skill."
+    },
+    {
+      "name": "caveman",
+      "source": "JuliusBrussee/caveman",
+      "install": "npx -y skills add JuliusBrussee/caveman --skill caveman --agent claude-code -g",
+      "description": "Réponses en style télégraphique, pour consommer moins de tokens",
+      "category": "productivity"
     }
   ]
 }
